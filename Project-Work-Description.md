@@ -104,6 +104,13 @@
 
 ***
 
+# Module Capabilities
+
+***
+
+***
+
+
 
 # Git Repository
 Для поєднання спільної роботи над проектом у ми будемо використовувати один спільний **git repository**. 
@@ -116,9 +123,22 @@
 
 **Merging branches:**
 
-`git checkout personal`
+`$ git checkout master`
 
-`git merge general`
+`$ git branch new-branch`
+
+`$ git checkout new-branch`
+
+`# ...develop some code...`
+
+`$ git add –A`
+
+`$ git commit –m "Some commit message"`
+
+`$ git checkout master`
+
+`$ git merge new-branch`
+
 
 Якщо внесети зміни в свою персональну версію і захочеться змінити, щоб мати той самий код у загальній версії то потрібно буде їх просто злити. Буде потрібно трохи подумати, щоб організувати commits в особистому відділенні. Буде потрібна фіксація в особистій гілці, яка містить лише ті зміни, які будуть вноситися до загальної версії.
 
